@@ -1,7 +1,7 @@
 ### Hi, I'm Rino 👋
 
 I build AI and automation tools, mostly in **Python** (my main language for years) and increasingly **Rust**: chatbots and speech, agent orchestration, local-first video, and games with an LLM inside.
-Based in Indonesia. I write and ship in Bahasa Indonesia and English.
+
 
 #### What I'm working on now
 
