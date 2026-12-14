@@ -1,34 +1,26 @@
-### Rino Alfian 👋
+### Hi, I'm Rino 👋
 
-> Building free, MIT-licensed open source tools for developers.
+I build local-first tools in **Rust** that run on your own machine: video studios, AI agent orchestration, and games with an LLM inside.
+Based in Indonesia. I write and ship in Bahasa Indonesia and English.
 
+#### What I'm working on now
 
----
+| Project | What it is |
+|---|---|
+| **[Sanggar](https://github.com/kunci115/sanggar)** ⭐ | Local-first studio that makes narrated videos from a prompt on your own hardware (Rust, Apple Silicon first). |
+| **[Tasklane](https://github.com/kunci115/tasklane)** | Open-source agent orchestration for GitHub issues: issue → reviewed pull request, humans approve anything risky. |
+| **[Lemurian](https://github.com/kunci115/lemurian)** | 3D MMORPG vertical slice: Unity 6 client, Rust authoritative server, NPCs that talk through an LLM. |
+| **[swarm-agent-coordination](https://github.com/kunci115/swarm-agent-coordination)** | Rules so several AI agents can share one repo without breaking it, from a 35-day production case study. |
 
-#### 🚀 Active Projects
+#### Earlier work
 
-| Project | Description | Stack |
-|---|---|---|
-| **[OpenReview](https://github.com/kunci115/open-review)** | AI-powered code review bot — catches bugs before merge | TypeScript · Docker · LLM |
-| **[thesis-assist](https://thesis.kolonix.com)** | AI research assistant for academic writing | Next.js · Python · Redis |
-| **[career-assist](https://career.kolonix.com)** | AI career guidance platform | Next.js · GPT |
+[siPintar](https://github.com/kunci115/siPintar), an Indonesian chatbot built on a neural network, and a
+[Rasa tutorial in Bahasa Indonesia](https://github.com/kunci115/Tutorial-Rasa-bahasa-indonesia) are still the most-starred things I've made.
 
-#### 🛠️ Stack
+#### Stack
 
-TypeScript · Python · Next.js · Docker · PostgreSQL · Redis · LLMs · DevOps · Rust 
+Rust · Python · TypeScript · Swift · C# · Blender scripting · LLM tooling
 
----
+#### Say hi
 
-#### ❤️ Sponsor
-
-If these tools help you, consider [sponsoring](https://github.com/sponsors/kunci115):
-
-| Tier | Price | |
-|---|---|---|
-| **Supporter** | $5/mo | Early access + sponsor badge |
-| **Pro** | $25/mo | Priority feature requests |
-| **Enterprise** | $100/mo | Dedicated support + custom features |
-
-[![Sponsor](https://img.shields.io/badge/Sponsor-❤️-ff69b4?logo=github)](https://github.com/sponsors/kunci115)
-
----
+Email: [rino.alpin@gmail.com](mailto:rino.alpin@gmail.com), or open an issue on any repo above.
